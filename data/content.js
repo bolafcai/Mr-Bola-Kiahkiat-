@@ -21,7 +21,7 @@ window.CONTENT = {
     "ending": {
       "title": "شكراً لكم ❤️",
       "line": "تحياتي على استماعكم يا إخواتي",
-      "signature": "مع مستر بولا",
+      "signature": "مستر بولا",
       "button": "نرجع للأول"
     }
   },
