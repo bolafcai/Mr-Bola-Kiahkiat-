@@ -139,25 +139,25 @@ window.CONTENT = {
         {
           "id": "a1",
           "title": "الأحد الأول",
-          "cover": "assets/images/ahad1.jpg",
+          "cover": "assets/images/uploads/question3-mxdjtb3c.png",
           "blocks": []
         },
         {
           "id": "a2",
           "title": "الأحد الثاني",
-          "cover": "assets/images/ahad2.jpg",
+          "cover": "assets/images/uploads/ffc8152a-a346-467e-9cf7-dc2ab4-mxdjth2a.png",
           "blocks": []
         },
         {
           "id": "a3",
           "title": "الأحد الثالث",
-          "cover": "assets/images/ahad3.jpg",
+          "cover": "assets/images/uploads/slid-st-mary-1-900x489-1-1-mxdjtq2h.jpg",
           "blocks": []
         },
         {
           "id": "a4",
           "title": "الأحد الرابع",
-          "cover": "assets/images/ahad4.jpg",
+          "cover": "assets/images/uploads/whatsapp-image-2026-10-21-at-6-mxdjtz24.jpeg",
           "blocks": []
         }
       ]
@@ -220,7 +220,7 @@ window.CONTENT = {
             },
             {
               "type": "image",
-              "src": "assets/images/uploads/3-mxcyk7hl.png",
+              "src": "",
               "text": ""
             }
           ]
