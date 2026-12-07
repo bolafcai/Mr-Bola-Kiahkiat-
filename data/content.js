@@ -205,17 +205,17 @@ window.CONTENT = {
           "blocks": [
             {
               "type": "video",
-              "src": "videos/madayeh1.mp4",
-              "text": ""
-            },
-            {
-              "type": "image",
-              "src": "assets/images/madayeh1.jpg",
+              "src": "",
               "text": ""
             },
             {
               "type": "text",
               "src": "",
+              "text": ""
+            },
+            {
+              "type": "image",
+              "src": "assets/images/uploads/3-mxcyk7hl.png",
               "text": ""
             }
           ]
