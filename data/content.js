@@ -12,11 +12,11 @@ window.CONTENT = {
     "contact": {
       "title": "تواصل معنا",
       "note": "لو عندك سؤال أو اقتراح عن شهر كيهك، كلمنا.",
-      "whatsapp": "",
+      "whatsapp": "01125675123",
       "facebook": "",
       "instagram": "",
       "youtube": "",
-      "email": ""
+      "email": "bola@gmail.com"
     },
     "ending": {
       "title": "شكراً لكم ❤️",
