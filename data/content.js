@@ -52,12 +52,12 @@ window.CONTENT = {
           "blocks": [
             {
               "type": "video",
-              "src": "videos/question1.mp4",
+              "src": "videos/question1-mxdjeclx.mp4",
               "text": ""
             },
             {
               "type": "image",
-              "src": "assets/images/question1.jpg",
+              "src": "assets/images/uploads/question1-mxdjg6u3.jpg",
               "text": ""
             }
           ]
@@ -69,12 +69,12 @@ window.CONTENT = {
           "blocks": [
             {
               "type": "video",
-              "src": "videos/question2.mp4",
+              "src": "videos/question2-mxdjibv3.mp4",
               "text": ""
             },
             {
               "type": "image",
-              "src": "assets/images/question2.jpg",
+              "src": "assets/images/uploads/question2-mxdjg0vt.jpg",
               "text": ""
             }
           ]
@@ -86,12 +86,12 @@ window.CONTENT = {
           "blocks": [
             {
               "type": "video",
-              "src": "videos/question3.mp4",
+              "src": "videos/question3-mxdji4ka.mp4",
               "text": ""
             },
             {
               "type": "image",
-              "src": "assets/images/question3.jpg",
+              "src": "assets/images/uploads/question3-mxdjfco0.png",
               "text": ""
             }
           ]
@@ -108,7 +108,12 @@ window.CONTENT = {
             },
             {
               "type": "image",
-              "src": "assets/images/question4.jpg",
+              "src": "assets/images/uploads/photo-2026-12-07-19-02-58-mxdjhn0v.jpg",
+              "text": ""
+            },
+            {
+              "type": "image",
+              "src": "assets/images/uploads/001-pope-tawadros-ii-p-mxdjhiuq.jpg",
               "text": ""
             }
           ]
