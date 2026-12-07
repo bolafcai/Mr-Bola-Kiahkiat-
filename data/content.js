@@ -129,10 +129,10 @@ window.CONTENT = {
       "tileDesc": "نتعرف على آحاد الشهر واحد واحد",
       "visible": true,
       "layout": "grid",
-      "itemLabel": "",
+      "itemLabel": "السؤال",
       "addLabel": "إضافة أحد",
-      "introTitle": "",
-      "introText": "",
+      "introTitle": "اهلاا بيكم في احاد شهر كيهك",
+      "introText": "النهارده هناخد رحلة مختلفة نتعرف فيها على احاد شهر كيهك",
       "showEnding": false,
       "defaultBlocks": [],
       "items": [
